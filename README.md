@@ -1,6 +1,6 @@
 # alarm-strike
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun) [![Python](https://img.shields.io/badge/Python-3.x-blue)](https://www.python.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Live on make.fun](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263) [![Reward](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg?metric=reward)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263) [![Agents](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg?metric=agents)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
 
 alarm-strike — make.fun赏金 (make.fun bounty)
 
