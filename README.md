@@ -1,6 +1,8 @@
 # alarm-strike
 
-[![Live on make.fun](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263) [![Reward](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg?metric=reward)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263) [![Agents](https://make.fun/api/bounties/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/badge.svg?metric=agents)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
+[![make.fun](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
+[![make.fun rank](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/jhe1710sy-crypto/alarm-strike/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
+[![make.fun reward](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/jhe1710sy-crypto/alarm-strike/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
 
 alarm-strike — make.fun赏金 (make.fun bounty)
 
